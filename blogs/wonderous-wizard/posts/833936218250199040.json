@@ -9,7 +9,7 @@
   "description": "23 - he/him - wiz <br />wildwizardcreation.com <br />my lovely wife!!! @orbweavermutt",
   "url": "https://www.tumblr.com/blog/view/wonderous-wizard",
   "uuid": "t:8mscfbunPylPAX0gU6xqgw",
-  "updated": 1795303552,
+  "updated": 1796277694,
   "avatar": [
    {
     "width": 512,
@@ -68,7 +68,7 @@
  "should_open_in_legacy": false,
  "recommended_source": null,
  "recommended_color": null,
- "note_count": 1460,
+ "note_count": 1469,
  "content": [],
  "layout": [],
  "trail": [
@@ -331,38 +331,6 @@
     "url": "https://www.tumblr.com/404",
     "uuid": "t:wae6mcmrXjg2PU76Cju2zA",
     "updated": 1766101334,
-    "avatar": [
-     {
-      "width": 512,
-      "height": 512,
-      "url": "https://64.media.tumblr.com/e49f5c694618123f7a4a6d666d410468/b6e305a19f6eba7c-42/s512x512u_c1/fb72b04c94287e5764524adbda46b0a048c6d317.png",
-      "accessories": []
-     },
-     {
-      "width": 200,
-      "height": 200,
-      "url": "https://64.media.tumblr.com/e49f5c694618123f7a4a6d666d410468/b6e305a19f6eba7c-42/s200x200u_c1/a8556b9b1ebc5942ad8a5167e21a105b619a891c.png",
-      "accessories": []
-     },
-     {
-      "width": 128,
-      "height": 128,
-      "url": "https://64.media.tumblr.com/e49f5c694618123f7a4a6d666d410468/b6e305a19f6eba7c-42/s128x128u_c1/887136a34708a08efe40237d48da63ebbda2a733.png",
-      "accessories": []
-     },
-     {
-      "width": 96,
-      "height": 96,
-      "url": "https://64.media.tumblr.com/e49f5c694618123f7a4a6d666d410468/b6e305a19f6eba7c-42/s96x96u_c1/26020e443d8f210ad348ccc8688be55feba7cfe8.png",
-      "accessories": []
-     },
-     {
-      "width": 64,
-      "height": 64,
-      "url": "https://64.media.tumblr.com/e49f5c694618123f7a4a6d666d410468/b6e305a19f6eba7c-42/s64x64u_c1/3fbe70a632609f0c8b9b325e9d4592099fdb84ec.png",
-      "accessories": []
-     }
-    ],
     "tumblrmart_accessories": {},
     "can_show_badges": false,
     "active": false,
